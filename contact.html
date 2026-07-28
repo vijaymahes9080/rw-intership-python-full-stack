@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Reach out to NovelNest book store for book recommendations, order support, pre-orders inquiries, or bookstore events reservations.">
+  <title>Contact Us | NovelNest Book Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header Navigation Bar -->
+  <header class="header">
+    <div class="container navbar">
+      <a href="index.html" class="logo">Novel<span>Nest</span></a>
+      
+      <input type="checkbox" id="menu-toggle" class="menu-checkbox">
+      <label for="menu-toggle" class="menu-label">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="portfolio.html">Curator Profile</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="contact.html" class="active">Contact Us</a></li>
+        <li><a href="login.html" class="nav-btn">Login</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main class="container section">
+    
+    <!-- Section Header Title -->
+    <div class="section-header text-center">
+      <h2>Get In Touch With Our Curators</h2>
+      <p class="text-muted">Have inquiries regarding order deliveries, pre-order titles, or custom book bindings? Shoot us a message!</p>
+    </div>
+
+    <!-- Contact Split Layout (Flex or Grid) -->
+    <div class="about-intro-grid">
+      
+      <!-- Contact Info Cards Column -->
+      <div class="contact-info-list" style="display: flex; flex-direction: column; gap: 20px;">
+        
+        <!-- Info Card 1: Address -->
+        <div class="card">
+          <h4>Physical Shop Location</h4>
+          <p class="text-muted" style="margin-top: 10px; font-size: 14px;">
+            123 Book Lane,<br>
+            Library District, CA 94016<br>
+            United States
+          </p>
+        </div>
+
+        <!-- Info Card 2: Call/Email -->
+        <div class="card">
+          <h4>Store Phone & Mail</h4>
+          <p class="text-muted" style="margin-top: 10px; font-size: 14px;">
+            <strong>Phone:</strong> +1 (555) 123-4567<br>
+            <strong>Support:</strong> support@novelnest.com<br>
+            <strong>Events Inquiries:</strong> events@novelnest.com
+          </p>
+        </div>
+
+        <!-- Info Card 3: Bookstore Hours -->
+        <div class="card">
+          <h4>Bookstore Opening Hours</h4>
+          <p class="text-muted" style="margin-top: 10px; font-size: 14px;">
+            Monday - Friday: 9:00 AM - 8:00 PM PST<br>
+            Saturday: 9:00 AM - 9:00 PM PST<br>
+            Sunday: 10:00 AM - 5:00 PM PST
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Contact Form Card Column -->
+      <div class="card">
+        <form action="#" method="POST" style="display: flex; flex-direction: column; gap: 18px;">
+          
+          <!-- Name Input -->
+          <div class="form-group" style="margin-bottom: 0;">
+            <label for="contact-name" class="form-label">Full Name</label>
+            <input type="text" id="contact-name" class="form-input" placeholder="e.g. John Doe" required>
+          </div>
+
+          <!-- Email Input -->
+          <div class="form-group" style="margin-bottom: 0;">
+            <label for="contact-email" class="form-label">Email Address</label>
+            <input type="email" id="contact-email" class="form-input" placeholder="john.doe@example.com" required>
+          </div>
+
+          <!-- Subject Input -->
+          <div class="form-group" style="margin-bottom: 0;">
+            <label for="contact-subject" class="form-label">Subject Inquiry</label>
+            <input type="text" id="contact-subject" class="form-input" placeholder="How can our curators assist you?" required>
+          </div>
+
+          <!-- Message Input -->
+          <div class="form-group" style="margin-bottom: 0;">
+            <label for="contact-message" class="form-label">Message Details</label>
+            <textarea id="contact-message" class="form-input" rows="5" placeholder="Tell us more about the book titles or custom orders..." style="resize: vertical; min-height: 100px;" required></textarea>
+          </div>
+
+          <!-- Submit Button -->
+          <div style="margin-top: 10px;">
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+          </div>
+
+        </form>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>Novel<span>Nest</span></h3>
+          <p>Empowering readers and authors to connect, discover, and share literature through accessible, independent bookstore spaces.</p>
+        </div>
+        <div class="footer-links-row">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="portfolio.html">Curator Profile</a>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 NovelNest Books. All rights reserved.</p>
+        <p>Built with Pure HTML5 & CSS3</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

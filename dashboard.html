@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Manage your book orders, reward points, pre-orders, and wishlist items inside your NovelNest Reader Account Dashboard.">
+  <title>Reader Dashboard | NovelNest Books</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header Navigation Bar -->
+  <header class="header">
+    <div class="container navbar">
+      <a href="index.html" class="logo">Novel<span>Nest</span></a>
+      
+      <input type="checkbox" id="menu-toggle" class="menu-checkbox">
+      <label for="menu-toggle" class="menu-label">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="portfolio.html">Curator Profile</a></li>
+        <li><a href="dashboard.html" class="active">Dashboard</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+        <li><a href="login.html" class="nav-btn">Login</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Dashboard Layout Wrapper -->
+  <main class="dashboard-wrapper">
+    
+    <!-- Sidebar Menu Options -->
+    <aside class="dashboard-sidebar">
+      <!-- User profile brief inside sidebar -->
+      <div class="dashboard-user-card">
+        <img class="dashboard-user-img" src="images/avatar.svg" alt="Active reader avatar photo">
+        <div class="dashboard-user-info">
+          <h4>Alex Mercer</h4>
+          <span>Club Member</span>
+        </div>
+      </div>
+
+      <!-- Navigation Links -->
+      <ul class="dashboard-menu">
+        <li><a href="dashboard.html" class="active">Dashboard</a></li>
+        <li><a href="portfolio.html">My Profile</a></li>
+        <li><a href="#">Order History</a></li>
+        <li><a href="#">My Wishlist</a></li>
+        <li><a href="#">Reading Clubs</a></li>
+        <li><a href="login.html" class="logout">Logout</a></li>
+      </ul>
+    </aside>
+
+    <!-- Main Content Panel -->
+    <section class="dashboard-content">
+      
+      <!-- Welcome Header -->
+      <div class="dashboard-header">
+        <h2>Reader Overview</h2>
+        <p class="text-muted">Welcome back, Reader Alex Mercer! Here is your bookstore order tracking and reading club summary.</p>
+      </div>
+
+      <!-- Stats Summary Cards (4 stats grid) -->
+      <div class="dashboard-grid">
+        
+        <!-- Stat Card 1: Books Purchased/Read -->
+        <div class="stat-card">
+          <div class="stat-icon">18</div>
+          <div class="stat-info">
+            <h5>Books Read</h5>
+            <p>Completed</p>
+          </div>
+        </div>
+
+        <!-- Stat Card 2: Club Points -->
+        <div class="stat-card">
+          <div class="stat-icon emerald-bg">450</div>
+          <div class="stat-info">
+            <h5>Club Points</h5>
+            <p>Reward Tier</p>
+          </div>
+        </div>
+
+        <!-- Stat Card 3: Active Pre-orders -->
+        <div class="stat-card">
+          <div class="stat-icon accent-bg">02</div>
+          <div class="stat-info">
+            <h5>Pre-orders</h5>
+            <p>Active Titles</p>
+          </div>
+        </div>
+
+        <!-- Stat Card 4: Wishlist Items -->
+        <div class="stat-card">
+          <div class="stat-icon amber-bg">09</div>
+          <div class="stat-info">
+            <h5>Wishlist</h5>
+            <p>Saved Books</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Order History Table UI Card -->
+      <div class="table-card">
+        <h3>Recent Book Purchases & Delivery Tracking</h3>
+        <div class="dashboard-table-container">
+          <table class="dashboard-table">
+            <thead>
+              <tr>
+                <th>Book Title</th>
+                <th>Author</th>
+                <th>Order Date</th>
+                <th>Price</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>The Great Gatsby (Hardcover)</td>
+                <td>F. Scott Fitzgerald</td>
+                <td>July 10, 2026</td>
+                <td>$14.99</td>
+                <td><span class="status-badge submitted">Delivered</span></td>
+              </tr>
+              <tr>
+                <td>Dune: Deluxe Collector Edition</td>
+                <td>Frank Herbert</td>
+                <td>July 18, 2026</td>
+                <td>$24.99</td>
+                <td><span class="status-badge submitted">Shipped</span></td>
+              </tr>
+              <tr>
+                <td>Foundation (E-Book edition)</td>
+                <td>Isaac Asimov</td>
+                <td>July 24, 2026</td>
+                <td>$12.50</td>
+                <td><span class="status-badge pending">Processing</span></td>
+              </tr>
+              <tr>
+                <td>To Kill a Mockingbird</td>
+                <td>Harper Lee</td>
+                <td>July 29, 2026</td>
+                <td>$9.99</td>
+                <td><span class="status-badge pending">Processing</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>Novel<span>Nest</span></h3>
+          <p>Empowering readers and authors to connect, discover, and share literature through accessible, independent bookstore spaces.</p>
+        </div>
+        <div class="footer-links-row">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="portfolio.html">Curator Profile</a>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="contact.html">Contact Us</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 NovelNest Books. All rights reserved.</p>
+        <p>Built with Pure HTML5 & CSS3</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

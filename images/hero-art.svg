@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="warmBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fdfa75" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#b45309" stop-opacity="0.15" />
+    </linearGradient>
+    <linearGradient id="book1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#be123c" />
+      <stop offset="100%" stop-color="#9f1239" />
+    </linearGradient>
+    <linearGradient id="book2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#047857" />
+      <stop offset="100%" stop-color="#065f46" />
+    </linearGradient>
+    <linearGradient id="book3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b45309" />
+      <stop offset="100%" stop-color="#92400e" />
+    </linearGradient>
+    <filter id="cozyShadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#292524" flood-opacity="0.15" />
+    </filter>
+  </defs>
+
+  <!-- Warm cozy background shape -->
+  <rect width="500" height="400" fill="url(#warmBg)" rx="16" />
+  <circle cx="120" cy="150" r="70" fill="#fbcfe8" opacity="0.15" />
+  <circle cx="380" cy="220" r="95" fill="#fef3c7" opacity="0.25" />
+
+  <!-- Cozy Books Tabletop setup -->
+  <g filter="url(#cozyShadow)">
+    
+    <!-- Table Surface -->
+    <path d="M 50,330 L 450,330" stroke="#78716c" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Book 3 (Bottom) -->
+    <rect x="120" y="280" width="220" height="46" rx="4" fill="url(#book3)" />
+    <rect x="330" y="284" width="10" height="38" rx="1" fill="#f5f5f4" />
+    <!-- Spine decorations -->
+    <line x1="140" y1="280" x2="140" y2="326" stroke="#fef3c7" stroke-width="2" opacity="0.4" />
+    <line x1="150" y1="280" x2="150" y2="326" stroke="#fef3c7" stroke-width="2" opacity="0.4" />
+
+    <!-- Book 2 (Middle) -->
+    <rect x="140" y="240" width="190" height="38" rx="4" fill="url(#book2)" />
+    <rect x="320" y="244" width="10" height="30" rx="1" fill="#f5f5f4" />
+    <line x1="165" y1="240" x2="165" y2="278" stroke="#ecfdf5" stroke-width="2" opacity="0.4" />
+
+    <!-- Book 1 (Top) -->
+    <rect x="130" y="198" width="180" height="40" rx="4" fill="url(#book1)" />
+    <rect x="300" y="202" width="10" height="32" rx="1" fill="#f5f5f4" />
+    <!-- Title tag on top book -->
+    <rect x="170" y="210" width="80" height="16" rx="2" fill="#fef3c7" />
+    <line x1="180" y1="218" x2="240" y2="218" stroke="#b45309" stroke-width="1.5" />
+
+    <!-- Coffee Mug -->
+    <path d="M 370,250 L 370,326 A 15,15 0 0 0 385,341 L 400,341 A 15,15 0 0 0 415,326 L 415,250 Z" fill="#e2e8f0" />
+    <!-- Mug Handle -->
+    <path d="M 415,265 C 435,265 435,310 415,310" fill="none" stroke="#e2e8f0" stroke-width="6" stroke-linecap="round" />
+    <!-- Warm Steam Rising -->
+    <path d="M 385,235 Q 380,225 385,215" fill="none" stroke="#a8a29e" stroke-width="2" stroke-linecap="round" opacity="0.5" />
+    <path d="M 398,232 Q 393,222 398,212" fill="none" stroke="#a8a29e" stroke-width="2" stroke-linecap="round" opacity="0.5" />
+
+    <!-- Reading Glasses (Resting on Book 1) -->
+    <!-- Left Rim -->
+    <circle cx="185" cy="188" r="14" fill="none" stroke="#1e293b" stroke-width="3" />
+    <!-- Right Rim -->
+    <circle cx="235" cy="188" r="14" fill="none" stroke="#1e293b" stroke-width="3" />
+    <!-- Bridge -->
+    <path d="M 199,185 Q 210,180 221,185" fill="none" stroke="#1e293b" stroke-width="3" />
+    <!-- Temples -->
+    <path d="M 171,188 Q 155,185 145,198" fill="none" stroke="#1e293b" stroke-width="2" stroke-linecap="round" />
+    <path d="M 249,188 Q 265,185 275,198" fill="none" stroke="#1e293b" stroke-width="2" stroke-linecap="round" />
+  </g>
+</svg>
