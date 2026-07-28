@@ -1,0 +1,25 @@
+# Dependencies
+vendor/
+node_modules/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# Environment variables & local logs
+.env
+*.log
+
+# Temporary / Cache files
+.cache/
+tmp/
+*.tmp
